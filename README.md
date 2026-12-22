@@ -13,6 +13,8 @@ redaction by voice just by saying a banned term. STT (Deepgram nova-3) and TTS
 
 **Zero-key:** no LLM API key, no external model account.
 
+> **Conversational AI Engine v3.** This recipe uses the v3 API through the Agora Agents Python SDK beta, `agora-agents==3.0.0b1`. pip installs a prerelease only when it is pinned exactly, as in `server/requirements.txt`. For the v2 version of this recipe, use the [`v2` branch](https://github.com/AgoraIO-Conversational-AI/recipe-agent-content-filter/tree/v2) or pass `--engine-version 2` to the Agora CLI.
+
 ## Prerequisites
 
 - [Python 3.10+](https://www.python.org/)
